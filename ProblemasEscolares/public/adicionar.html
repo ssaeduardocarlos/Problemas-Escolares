@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Problema</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pagina">
+        <div class="topo-pagina">
+            <p>NOVO PROBLEMA</p>
+            <h1>Adicionar problema</h1>
+            <h2>Ajude a melhorar sua escola</h2>
+        </div>
+
+        <form class="formulario" id="form-problema">
+            <div class="campo">
+                <p>Nome do problema</p>
+                <input type="text" name="nome" placeholder="Ex.: Ar condicionado quebrado" required>
+            </div>
+
+            <div class="campo">
+                <p>Número da sala</p>
+                <input type="number" name="sala" placeholder="Ex.: 12">
+            </div>
+
+            <div class="campo">
+                <p>Categoria</p>
+                <select name="categoria">
+                    <option>Infraestrutura</option>
+                    <option>Equipamentos</option>
+                    <option>Limpeza</option>
+                    <option>Segurança</option>
+                    <option>Outro</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <p>Descrição do problema</p>
+                <textarea name="descricao" placeholder="Explique o problema..." required></textarea>
+            </div>
+
+            <div class="campo">
+                <p>Local</p>
+                <input type="text" name="local" placeholder="Ex.: Sala 12" required>
+            </div>
+
+            <button type="submit">ENVIAR PROBLEMA</button>
+        </form>
+
+        <div class="menu">
+            <a href="index.html">🏠<p>Início</p></a>
+            <a href="problemas.html">✓<p>Problemas</p></a>
+            <a href="solucionados.html">✓<p>Resolvidos</p></a>
+            <a href="adicionar.html">+<p>Adicionar</p></a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
